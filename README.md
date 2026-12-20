@@ -273,3 +273,9 @@ GitHub's **"Cite this repository"** button (from `CITATION.cff`) gives the same 
 ## Licence
 
 MIT, see [`LICENSE`](LICENSE). This is an independent implementation; it contains no ComRISB source code.
+
+## Author
+
+**Gokaran Shukla** — computational condensed matter physicist
+
+[GitHub](https://github.com/Gokaran-Shukla) · [Website](https://gokaran-shukla.github.io) · [Google Scholar](https://scholar.google.com/citations?user=ChR9ktYAAAAJ) · [ORCID](https://orcid.org/0000-0001-9332-3332)
